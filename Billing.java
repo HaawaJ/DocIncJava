@@ -1,12 +1,15 @@
+import java.util.Date;
+import java.math.BigDecimal;
+
 public class Billing {
 
-	private String billingId;
-	private Decimal chargeAmount;
-	private Date billingDate;
+    private String billingId;
+    private BigDecimal chargeAmount;
+    private Date billingDate;
 
-	public Decimal calculateCharge() {
-		// TODO - implement Billing.calculateCharge
-		throw new UnsupportedOperationException();
-	}
+    public BigDecimal calculateCharge() {
+        // TODO - implement Billing.calculateCharge
+        throw new UnsupportedOperationException();
+    }
 
 }
