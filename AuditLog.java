@@ -1,6 +1,6 @@
 public class AuditLog {
 
-	private string logId;
+	private String logId;
 	private String action;
 	private DateTime timestamp;
 
